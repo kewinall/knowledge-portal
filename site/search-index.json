@@ -11,9 +11,26 @@
       "Cloud",
       "資安"
     ],
-    "updated": "2026-11-28",
+    "updated": "2026-11-29",
     "url": "engineering/daily-tech-digest/index.html",
     "source_path": "engineering/daily-tech-digest/index.html"
+  },
+  {
+    "title": "每日技術摘要｜2026-11-29｜GeoServer／Drupal 緊急盤點、PostgreSQL 修補與 AWS 身分追蹤",
+    "description": "GeoServer／Drupal 緊急盤點、PostgreSQL 修補與 AWS 身分追蹤。",
+    "category": "engineering",
+    "category_label": "工程",
+    "tags": [
+      "每日摘要",
+      "資安",
+      "Kubernetes",
+      "資料工程",
+      "Cloud",
+      "AI"
+    ],
+    "updated": "2026-11-29",
+    "url": "engineering/daily-tech-digest/2026-11-29.html",
+    "source_path": "engineering/daily-tech-digest/2026-11-29.html"
   },
   {
     "title": "每日技術摘要｜2026-11-28｜Quay 修補、Airflow 排查與 BigQuery 舊 API",
