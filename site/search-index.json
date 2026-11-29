@@ -11,9 +11,26 @@
       "Cloud",
       "資安"
     ],
-    "updated": "2026-11-29",
+    "updated": "2026-11-30",
     "url": "engineering/daily-tech-digest/index.html",
     "source_path": "engineering/daily-tech-digest/index.html"
+  },
+  {
+    "title": "每日技術摘要｜2026-11-30｜台灣入口網與郵件閘道弱點、Databricks 儲存盤點",
+    "description": "台灣入口網與郵件閘道弱點、Databricks 儲存盤點。",
+    "category": "engineering",
+    "category_label": "工程",
+    "tags": [
+      "每日摘要",
+      "資安",
+      "Kubernetes",
+      "資料工程",
+      "Cloud",
+      "AI"
+    ],
+    "updated": "2026-11-30",
+    "url": "engineering/daily-tech-digest/2026-11-30.html",
+    "source_path": "engineering/daily-tech-digest/2026-11-30.html"
   },
   {
     "title": "每日技術摘要｜2026-11-29｜GeoServer／Drupal 緊急盤點、PostgreSQL 修補與 AWS 身分追蹤",
