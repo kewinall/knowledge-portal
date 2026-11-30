@@ -11,9 +11,26 @@
       "Cloud",
       "資安"
     ],
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "url": "engineering/daily-tech-digest/index.html",
     "source_path": "engineering/daily-tech-digest/index.html"
+  },
+  {
+    "title": "每日技術摘要｜2026-12-01｜CloudFormation 部署控管、OpenAI 舊流程停用與 AWS Quick 預覽",
+    "description": "2 則重點＋1 則短訊：CloudFormation/CDK 新部署控管、OpenAI 三項舊流程的停用日，以及 AWS Quick 主動跟進預覽。",
+    "category": "engineering",
+    "category_label": "工程",
+    "tags": [
+      "每日摘要",
+      "資安",
+      "Kubernetes",
+      "資料工程",
+      "Cloud",
+      "AI"
+    ],
+    "updated": "2026-12-01",
+    "url": "engineering/daily-tech-digest/2026-12-01.html",
+    "source_path": "engineering/daily-tech-digest/2026-12-01.html"
   },
   {
     "title": "每日技術摘要｜2026-11-30｜台灣入口網與郵件閘道弱點、Databricks 儲存盤點",
