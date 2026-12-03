@@ -11,9 +11,25 @@
       "Cloud",
       "資安"
     ],
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "url": "engineering/daily-tech-digest/index.html",
     "source_path": "engineering/daily-tech-digest/index.html"
+  },
+  {
+    "title": "每日技術摘要｜2026-12-04｜Apigee hybrid 修補、Aurora 複寫到 Iceberg 與 Workbench 換 CLI",
+    "description": "2 則重點＋1 則短訊：準備 Apigee hybrid 安全更新、驗證 Aurora 到 Iceberg 的複寫，以及檢查新版 Workbench 的 CLI 相依。",
+    "category": "engineering",
+    "category_label": "工程",
+    "tags": [
+      "每日摘要",
+      "資安",
+      "資料工程",
+      "Cloud",
+      "AI"
+    ],
+    "updated": "2026-12-04",
+    "url": "engineering/daily-tech-digest/2026-12-04.html",
+    "source_path": "engineering/daily-tech-digest/2026-12-04.html"
   },
   {
     "title": "每日技術摘要｜2026-12-03｜GitHub Actions 預設封鎖、Iceberg 分享撤回與 Grafana 告警逾時",
