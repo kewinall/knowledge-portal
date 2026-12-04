@@ -11,9 +11,24 @@
       "Cloud",
       "資安"
     ],
-    "updated": "2026-12-04",
+    "updated": "2026-12-05",
     "url": "engineering/daily-tech-digest/index.html",
     "source_path": "engineering/daily-tech-digest/index.html"
+  },
+  {
+    "title": "每日技術摘要｜2026-12-05｜Dataform 費用標籤、Managed Airflow Gen 2 限制與監控配額",
+    "description": "2 則重點＋1 則短訊：讓 Dataform 查詢用量可歸屬、檢查 Airflow 環境能否重建，另留意跨專案監控配額。",
+    "category": "engineering",
+    "category_label": "工程",
+    "tags": [
+      "每日摘要",
+      "資料工程",
+      "Cloud",
+      "可觀測性"
+    ],
+    "updated": "2026-12-05",
+    "url": "engineering/daily-tech-digest/2026-12-05.html",
+    "source_path": "engineering/daily-tech-digest/2026-12-05.html"
   },
   {
     "title": "每日技術摘要｜2026-12-04｜Apigee hybrid 修補、Aurora 複寫到 Iceberg 與 Workbench 換 CLI",
