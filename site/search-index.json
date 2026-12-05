@@ -11,9 +11,25 @@
       "Cloud",
       "資安"
     ],
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "url": "engineering/daily-tech-digest/index.html",
     "source_path": "engineering/daily-tech-digest/index.html"
+  },
+  {
+    "title": "每日技術摘要｜2026-12-06｜Qwen4 開放權重、OpenCode MCP 重連與 Kubernetes 1.38 候選版",
+    "description": "2 則重點＋1 則短訊：先量 Qwen4 的本機記憶體、驗證 OpenCode 的 MCP 重連，再用測試環境看 Kubernetes 1.38 RC。",
+    "category": "engineering",
+    "category_label": "工程",
+    "tags": [
+      "每日摘要",
+      "AI",
+      "Agent",
+      "MCP",
+      "Kubernetes"
+    ],
+    "updated": "2026-12-06",
+    "url": "engineering/daily-tech-digest/2026-12-06.html",
+    "source_path": "engineering/daily-tech-digest/2026-12-06.html"
   },
   {
     "title": "每日技術摘要｜2026-12-05｜Dataform 費用標籤、Managed Airflow Gen 2 限制與監控配額",
