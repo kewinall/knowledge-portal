@@ -11,9 +11,25 @@
       "Cloud",
       "資安"
     ],
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "url": "engineering/daily-tech-digest/index.html",
     "source_path": "engineering/daily-tech-digest/index.html"
+  },
+  {
+    "title": "每日技術摘要｜2026-12-07｜OpenHands Sandbox 設定、Snowflake SCD2 增量刷新與 Grafana 共享變數",
+    "description": "2 則重點＋1 則短訊：驗證排程使用指定 Sandbox、確認 SCD2 歷史正確再量刷新效能，另看 Grafana 跨儀表板變數。",
+    "category": "engineering",
+    "category_label": "工程",
+    "tags": [
+      "每日摘要",
+      "Agent",
+      "資料工程",
+      "Cloud",
+      "可觀測性"
+    ],
+    "updated": "2026-12-07",
+    "url": "engineering/daily-tech-digest/2026-12-07.html",
+    "source_path": "engineering/daily-tech-digest/2026-12-07.html"
   },
   {
     "title": "每日技術摘要｜2026-12-06｜Qwen4 開放權重、OpenCode MCP 重連與 Kubernetes 1.38 候選版",
