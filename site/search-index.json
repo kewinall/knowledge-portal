@@ -11,9 +11,25 @@
       "Cloud",
       "資安"
     ],
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "url": "engineering/daily-tech-digest/index.html",
     "source_path": "engineering/daily-tech-digest/index.html"
+  },
+  {
+    "title": "每日技術摘要｜2026-12-09｜TeamViewer 緊急修補、Snowflake MCP 長任務與 AlloyDB PSC 預設",
+    "description": "3 則重點：查 TeamViewer 兩端版本、用同一個 handle 追 Snowflake Agent 長任務、在新專案驗證 AlloyDB 私有連線。",
+    "category": "engineering",
+    "category_label": "工程",
+    "tags": [
+      "每日摘要",
+      "Agent",
+      "MCP",
+      "Cloud",
+      "資安"
+    ],
+    "updated": "2026-12-09",
+    "url": "engineering/daily-tech-digest/2026-12-09.html",
+    "source_path": "engineering/daily-tech-digest/2026-12-09.html"
   },
   {
     "title": "每日技術摘要｜2026-12-08｜Backup and DR 修補、Unity Gateway 政策追蹤與 AWS Composer 停用",
