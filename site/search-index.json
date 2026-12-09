@@ -11,9 +11,27 @@
       "Cloud",
       "資安"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "url": "engineering/daily-tech-digest/index.html",
     "source_path": "engineering/daily-tech-digest/index.html"
+  },
+  {
+    "title": "每日技術摘要｜2026-12-10｜BigQuery 維度快照、GKE 空 NEG 預建與 Gemini 工作流程 Skills",
+    "description": "3 則重點：BigQuery 串流補值要驗時點、GKE 可先建空 NEG 但仍要驗健康、Gemini 能把 Skill 加到指定流程步驟。",
+    "category": "engineering",
+    "category_label": "工程",
+    "tags": [
+      "每日摘要",
+      "BigQuery",
+      "GKE",
+      "Gemini",
+      "資料工程",
+      "Cloud",
+      "Agent"
+    ],
+    "updated": "2026-12-10",
+    "url": "engineering/daily-tech-digest/2026-12-10.html",
+    "source_path": "engineering/daily-tech-digest/2026-12-10.html"
   },
   {
     "title": "每日技術摘要｜2026-12-09｜TeamViewer 緊急修補、Snowflake MCP 長任務與 AlloyDB PSC 預設",
