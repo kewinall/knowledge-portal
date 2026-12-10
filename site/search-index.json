@@ -11,9 +11,26 @@
       "Cloud",
       "資安"
     ],
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "url": "engineering/daily-tech-digest/index.html",
     "source_path": "engineering/daily-tech-digest/index.html"
+  },
+  {
+    "title": "每日技術摘要｜2026-12-11｜Node.js 安全更新、Snowflake 標籤政策與 Grafana Agent 查詢",
+    "description": "3 則重點：Node.js 更新要驗正在跑的版本，Snowflake 標籤政策要驗角色，Grafana Agent 查詢先比對監控面板。",
+    "category": "engineering",
+    "category_label": "工程",
+    "tags": [
+      "每日摘要",
+      "Node.js",
+      "Snowflake",
+      "Grafana",
+      "資安",
+      "Agent"
+    ],
+    "updated": "2026-12-11",
+    "url": "engineering/daily-tech-digest/2026-12-11.html",
+    "source_path": "engineering/daily-tech-digest/2026-12-11.html"
   },
   {
     "title": "每日技術摘要｜2026-12-10｜BigQuery 維度快照、GKE 空 NEG 預建與 Gemini 工作流程 Skills",
