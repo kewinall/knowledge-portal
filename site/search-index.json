@@ -11,9 +11,26 @@
       "Cloud",
       "資安"
     ],
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "url": "engineering/daily-tech-digest/index.html",
     "source_path": "engineering/daily-tech-digest/index.html"
+  },
+  {
+    "title": "每日技術摘要｜2026-12-12｜GPT‑6.3 Astra、Azure Taiwan North 與 Bigtable 記憶體層",
+    "description": "3 則重點：Astra 長任務先驗收結果，Azure 台灣區先確認服務和配額，Bigtable 記憶體層先量尾延遲與成本。",
+    "category": "engineering",
+    "category_label": "工程",
+    "tags": [
+      "每日摘要",
+      "OpenAI",
+      "Azure",
+      "Bigtable",
+      "Cloud",
+      "資料工程"
+    ],
+    "updated": "2026-12-12",
+    "url": "engineering/daily-tech-digest/2026-12-12.html",
+    "source_path": "engineering/daily-tech-digest/2026-12-12.html"
   },
   {
     "title": "每日技術摘要｜2026-12-11｜Node.js 安全更新、Snowflake 標籤政策與 Grafana Agent 查詢",
