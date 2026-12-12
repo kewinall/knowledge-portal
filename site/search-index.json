@@ -11,9 +11,26 @@
       "Cloud",
       "資安"
     ],
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "url": "engineering/daily-tech-digest/index.html",
     "source_path": "engineering/daily-tech-digest/index.html"
+  },
+  {
+    "title": "每日技術摘要｜2026-12-13｜Aurora DSQL 復原、Hermes Agent 穩定版與 Databricks 私有 Git",
+    "description": "3 則重點：Aurora DSQL 先查可復原時間，Hermes 升級先驗唯讀流程，Databricks 私有 Git 先測網路與權限。",
+    "category": "engineering",
+    "category_label": "工程",
+    "tags": [
+      "每日摘要",
+      "Cloud",
+      "AI",
+      "Agent",
+      "資料工程",
+      "Git"
+    ],
+    "updated": "2026-12-13",
+    "url": "engineering/daily-tech-digest/2026-12-13.html",
+    "source_path": "engineering/daily-tech-digest/2026-12-13.html"
   },
   {
     "title": "每日技術摘要｜2026-12-12｜GPT‑6.3 Astra、Azure Taiwan North 與 Bigtable 記憶體層",
