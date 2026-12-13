@@ -11,9 +11,26 @@
       "Cloud",
       "資安"
     ],
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "url": "engineering/daily-tech-digest/index.html",
     "source_path": "engineering/daily-tech-digest/index.html"
+  },
+  {
+    "title": "每日技術摘要｜2026-12-14｜GitLab 安全更新、BigQuery AgentOps 與 OpenSearch 向量基準",
+    "description": "自架 GitLab 先查版本，BigQuery Agent 先驗權限與答案，OpenSearch 先以自己的資料測成本和延遲。",
+    "category": "engineering",
+    "category_label": "工程",
+    "tags": [
+      "每日摘要",
+      "資安",
+      "GitLab",
+      "AgentOps",
+      "BigQuery",
+      "OpenSearch"
+    ],
+    "updated": "2026-12-14",
+    "url": "engineering/daily-tech-digest/2026-12-14.html",
+    "source_path": "engineering/daily-tech-digest/2026-12-14.html"
   },
   {
     "title": "每日技術摘要｜2026-12-13｜Aurora DSQL 復原、Hermes Agent 穩定版與 Databricks 私有 Git",
