@@ -11,9 +11,25 @@
       "Cloud",
       "資安"
     ],
-    "updated": "2026-12-14",
+    "updated": "2026-12-15",
     "url": "engineering/daily-tech-digest/index.html",
     "source_path": "engineering/daily-tech-digest/index.html"
+  },
+  {
+    "title": "每日技術摘要｜2026-12-15｜Copilot 模型退場、BigQuery 管理入口與 DynamoDB 跨區轉換",
+    "description": "先檢查 Copilot 固定模型與 BigQuery 值班手冊，再用非正式表測 DynamoDB 跨區一致性的代價。",
+    "category": "engineering",
+    "category_label": "工程",
+    "tags": [
+      "每日摘要",
+      "AI",
+      "Copilot",
+      "BigQuery",
+      "DynamoDB"
+    ],
+    "updated": "2026-12-15",
+    "url": "engineering/daily-tech-digest/2026-12-15.html",
+    "source_path": "engineering/daily-tech-digest/2026-12-15.html"
   },
   {
     "title": "每日技術摘要｜2026-12-14｜GitLab 安全更新、BigQuery AgentOps 與 OpenSearch 向量基準",
