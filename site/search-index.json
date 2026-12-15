@@ -11,9 +11,26 @@
       "Cloud",
       "資安"
     ],
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "url": "engineering/daily-tech-digest/index.html",
     "source_path": "engineering/daily-tech-digest/index.html"
+  },
+  {
+    "title": "每日技術摘要｜2026-12-16｜Bedrock 費用歸屬、Flink 切換與 Agent 評測",
+    "description": "先對帳，再用測試資料驗證串流切換及 Agent 評測。",
+    "category": "engineering",
+    "category_label": "工程",
+    "tags": [
+      "每日摘要",
+      "AI",
+      "FinOps",
+      "Flink",
+      "Bedrock",
+      "Harbor"
+    ],
+    "updated": "2026-12-16",
+    "url": "engineering/daily-tech-digest/2026-12-16.html",
+    "source_path": "engineering/daily-tech-digest/2026-12-16.html"
   },
   {
     "title": "每日技術摘要｜2026-12-15｜Copilot 模型退場、BigQuery 管理入口與 DynamoDB 跨區轉換",
