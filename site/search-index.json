@@ -11,9 +11,24 @@
       "Cloud",
       "資安"
     ],
-    "updated": "2026-12-17",
+    "updated": "2026-12-18",
     "url": "engineering/daily-tech-digest/index.html",
     "source_path": "engineering/daily-tech-digest/index.html"
+  },
+  {
+    "title": "每日技術摘要｜2026-12-18｜WorkSpaces 檔案重新驗證、SES 辨識自動回覆",
+    "description": "共用串流工作環境可要求重新登入雲端硬碟；郵件流程可把自動回覆與暫時投遞問題分開。",
+    "category": "engineering",
+    "category_label": "工程",
+    "tags": [
+      "每日摘要",
+      "AWS",
+      "WorkSpaces Applications",
+      "SES"
+    ],
+    "updated": "2026-12-18",
+    "url": "engineering/daily-tech-digest/2026-12-18.html",
+    "source_path": "engineering/daily-tech-digest/2026-12-18.html"
   },
   {
     "title": "每日技術摘要｜2026-12-17｜Security Hub 核心功能、BigQuery 單筆向量搜尋",
