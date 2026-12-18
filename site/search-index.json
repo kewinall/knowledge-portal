@@ -11,9 +11,24 @@
       "Cloud",
       "資安"
     ],
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "url": "engineering/daily-tech-digest/index.html",
     "source_path": "engineering/daily-tech-digest/index.html"
+  },
+  {
+    "title": "每日技術摘要｜2026-12-19｜BigQuery 血緣預設關閉、Claude Code MCP Skills 正式推出、Iceberg 增量刷新",
+    "description": "先確認 BigQuery 血緣設定，再小範圍測試 Claude Code 的遠端 Skills 與 Iceberg 管線刷新。",
+    "category": "engineering",
+    "category_label": "工程",
+    "tags": [
+      "每日摘要",
+      "BigQuery",
+      "Claude Code",
+      "Apache Iceberg"
+    ],
+    "updated": "2026-12-19",
+    "url": "engineering/daily-tech-digest/2026-12-19.html",
+    "source_path": "engineering/daily-tech-digest/2026-12-19.html"
   },
   {
     "title": "每日技術摘要｜2026-12-18｜WorkSpaces 檔案重新驗證、SES 辨識自動回覆",
